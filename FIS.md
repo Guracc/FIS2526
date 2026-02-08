@@ -5,6 +5,7 @@
 	- **[[Stili Architetturali]]**
 		- [[Client-Server]]
 		- [[Layered]]
+		- [[Pipe and Filter]]
 		- [[Repository]]
 		- [[Three-Tier Client-Server]]
 		- [[Two tier]]

@@ -14,7 +14,7 @@
 - [[Client-Server]]
 	- [[Two tier]]/Three tier
 - P2P
-- Pipe and Filter
+- [[Pipe and Filter]]
 - Broadcast Model
 - Service Oriented Architecture
 - Microservice
