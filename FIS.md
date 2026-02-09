@@ -3,8 +3,15 @@
 
 - **[[Design Architetturale]]**
 	- **[[Stili Architetturali]]**
+		- **[[Stili di Controllo]]**
+			- [[Broadcast model]]
+			- [[Call-return model]]
+			- [[Manager model]]
+		- [[Architetture Eterogenee]]
 		- [[Client-Server]]
 		- [[Layered]]
+		- [[Microservice]]
+		- [[P2P]]
 		- [[Pipe and Filter]]
 		- [[Repository]]
 		- [[Three-Tier Client-Server]]
@@ -27,6 +34,7 @@
 - **[[Sviluppo Software]]**
 	- [[Fasi del development]]
 	- [[Fasi del Management]]
+- **[[UML]]**
 - [[DevOps]]
 
 %% End Waypoint %%

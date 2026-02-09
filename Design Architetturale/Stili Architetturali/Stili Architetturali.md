@@ -13,12 +13,17 @@
 - [[FIS/Design Architetturale/Stili Architetturali/Repository]]
 - [[Client-Server]]
 	- [[Two tier]]/Three tier
-- P2P
+- [[P2P]]
 - [[Pipe and Filter]]
-- Broadcast Model
 - Service Oriented Architecture
-- Microservice
+- [[Microservice]]
+- **[[Stili di Controllo]]**
+	- Broadcast Model
+	- Call-return model
+	- Manager Model
 
 **Stile strutturale vs Stile di controllo**:
 - Strutturale: solo info strutturali
 - Di controllo: anche info (o solo) di controllo
+
+[[Architetture Eterogenee]]
