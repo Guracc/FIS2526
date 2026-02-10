@@ -36,4 +36,16 @@ Per la logica di controllo usare lo Pseudocodice:
 
 ### Quando e dove usare i sequence diagram:
 - A livello requisiti (**prospettiva concettuale**):
+	- Use Case diagram
+	- Descrizione degli Utenti
+	- SSD sequence diagram (*system sequence diagram*)
 - A livello di design (**prospettiva Software**):
+	- SD Sequence diagram
+
+#### Sequence Diagram di Sistema
+Un diagramma di sequenza di sistema illustra gli eventi di input ed output del sistema relativi ad uno scenario (o più) di un caso d’uso
+Il sistema é visto come scatola nera (esattamente come negli use case o use case diagram)
+
+- Utile per chiarire input/output del sistema
+- Utile nella fase di testing
+- Punto di partenza per la *progettazione delle classi*, **é molto difficile passare da Requisiti a Design**

@@ -1,13 +1,26 @@
 ![[Pasted image 20260210103927.png]]
 
+**I più utilizzati sono:**
+- [[Class Diagram]]
+- [[Activity Diagram]]
+- [[Sequence Diagram]]
+- [[Use Case Diagrams]]
+- [[State Machine Diagram]]
+
 %% Begin Waypoint %%
 - **attachments**
 
+- [[Activity Diagram]]
 - [[Class Diagram]]
+- [[Communication Diagram]]
+- [[Component Diagram]]
 - [[concetto di profilo]]
+- [[Deployment Diagram]]
 - [[Diagrammi di Interazione]]
 - [[Object Diagram]]
+- [[Package Diagram]]
 - [[Sequence Diagram]]
+- [[State Machine Diagram]]
 
 %% End Waypoint %%
 UML o *Unified Modeling Language* é una famiglia di notazioni grafiche utili a supportare la descrizione e la progettazione dei sistemi software
@@ -73,13 +86,13 @@ Chiamiamo **Modello** un insieme di diagrammi che descrivono aspetti diversi del
 
 Citato da **Philippe Kruchten**
 
-| Vista            | Ruolo           | Obiettivo (Sintesi)                     | Diagrammi Tipici                                                                             |
-| :--------------- | :-------------- | :-------------------------------------- | :------------------------------------------------------------------------------------------- |
-| **Logica**       | Architetti      | Struttura funzionale e astrazione dati. | [[Class Diagram]], Object Diagram                                                            |
-| **Processo**     | Integratori     | Flussi dinamici, runtime e prestazioni. | [[Diagrammi di Interazione]], [[Activity Diagram]], [[State Machine Diagram]], Communication Diagram |
-| **Sviluppo**     | Programmatori   | Organizzazione moduli e file sorgente.  | [[Component Diagram]], Package.                                                              |
-| **Fisica**       | Sistemisti      | Distribuzione su hardware e reti.       | [[Deployment Diagram]]                                                                       |
-| **Scenari (+1)** | Analisti/Utenti | Requisiti e comportamento esterno.      | [[Use Case Diagram]]                                                                         |
+| Vista            | Ruolo           | Obiettivo (Sintesi)                     | Diagrammi Tipici                                                                                         |
+| :--------------- | :-------------- | :-------------------------------------- | :------------------------------------------------------------------------------------------------------- |
+| **Logica**       | Architetti      | Struttura funzionale e astrazione dati. | [[Class Diagram]], [[Object Diagram]]                                                                    |
+| **Processo**     | Integratori     | Flussi dinamici, runtime e prestazioni. | [[Diagrammi di Interazione]], [[Activity Diagram]], [[State Machine Diagram]], [[Communication Diagram]] |
+| **Sviluppo**     | Programmatori   | Organizzazione moduli e file sorgente.  | [[Component Diagram]], [[Package Diagram]].                                                              |
+| **Fisica**       | Sistemisti      | Distribuzione su hardware e reti.       | [[Deployment Diagram]]                                                                                   |
+| **Scenari (+1)** | Analisti/Utenti | Requisiti e comportamento esterno.      | [[Use Case Diagrams]]                                                                                    |
 
 ---
 > [!INFO] **Il Modello**
