@@ -9,6 +9,7 @@
 
 		- [[Abstract Factory]]
 		- [[Adapter Method]]
+		- [[Facade Method]]
 		- [[Factory Method]]
 		- [[GRASP]]
 	- **[[Stili Architetturali]]**

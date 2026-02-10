@@ -24,6 +24,7 @@ Nota: [[Frameworks]]
 
 - [[Abstract Factory]]
 - [[Adapter Method]]
+- [[Facade Method]]
 - [[Factory Method]]
 - [[GRASP]]
 
