@@ -5,5 +5,13 @@ Implementare la parte invariante di un algoritmo una sola volta, e lasciare.
 ![[Pasted image 20260210220819.png]]
 
 Nelle classi concrete **non** andiamo a overridare il templateMethod, e praticamente lasciamo dei buchi dove vogliamo lasciare la customizzazione
+Si esegue l'*Inversione di Controllo*.
 ### Conseguenze
-Pro e contro dell'applicazione
+Tecnica fondamentale per il riuso del codice:
+- Molto usata nelle librerie e **framework**
+Realizza inversione del flusso
+Permette di avere anche più sottoclassi concrete
+- Login1, login2, login3
+
+Importante chiarire bene quali operazioni devono essere ridefinite nelle classi:
+- Parte fissa vs. parte variabile

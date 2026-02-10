@@ -12,6 +12,8 @@
 		- [[Facade Method]]
 		- [[Factory Method]]
 		- [[GRASP]]
+		- [[MVC]]
+		- [[Observer Method]]
 		- [[Template Method]]
 	- **[[Stili Architetturali]]**
 		- **[[Stili di Controllo]]**
