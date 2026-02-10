@@ -12,6 +12,7 @@
 		- [[Facade Method]]
 		- [[Factory Method]]
 		- [[GRASP]]
+		- [[Template Method]]
 	- **[[Stili Architetturali]]**
 		- **[[Stili di Controllo]]**
 			- [[Broadcast model]]

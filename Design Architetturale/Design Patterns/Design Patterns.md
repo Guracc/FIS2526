@@ -27,5 +27,6 @@ Nota: [[Frameworks]]
 - [[Facade Method]]
 - [[Factory Method]]
 - [[GRASP]]
+- [[Template Method]]
 
 %% End Landmark %%
