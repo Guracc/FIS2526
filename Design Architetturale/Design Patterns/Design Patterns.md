@@ -20,6 +20,9 @@ Alternative sono:
 Nota: [[Frameworks]]
 
 %% Begin Landmark %%
+- **attachments**
+
+- [[Abstract Factory]]
 - [[Factory Method]]
 - [[GRASP]]
 

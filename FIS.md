@@ -5,6 +5,9 @@
 	- **attachments**
 
 	- **[[Design Patterns]]**
+		- **attachments**
+
+		- [[Abstract Factory]]
 		- [[Factory Method]]
 		- [[GRASP]]
 	- **[[Stili Architetturali]]**
