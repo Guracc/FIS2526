@@ -43,7 +43,14 @@ Gli IDE di norma hanno refactoring semplici, esistono anche tool e plug-in che *
 %% Begin Waypoint %%
 - **attachments**
 
+- **Refactoring Complessi**
+	- **attachments**
+
+	- [[Replace Conditional with Polymorphism]]
+	- [[Replace Inheritance with Delegation]]
+	- [[Separate Domain from Presentation]]
 - [[Code Smells]]
+- [[Extract Class]]
 - [[Extract Method]]
 - [[Move Method]]
 - [[Replace parameter with Method]]
