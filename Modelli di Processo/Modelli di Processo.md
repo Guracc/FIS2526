@@ -152,3 +152,9 @@ Un **Modello** di sviluppo è un'astrazione/semplificazione del **processo di sv
 
 ---
 Vedi anche: [[Dev-Ops]]
+
+
+%% Begin Waypoint %%
+- **[[Modelli di Processo]]**
+
+%% End Waypoint %%

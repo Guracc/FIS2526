@@ -1,3 +1,5 @@
+> [!danger]Libri demmerda
+> Refactoring: Improving the design of existing code
 ### Definizione Refactoring:
 Una *riorganizzazione*, *ristrutturazione del codice*
 Ma **non**:

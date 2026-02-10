@@ -136,3 +136,20 @@ Però come dice Fowler, "Uno, due molti UML", l'*UML Convenzionale*, ovvero quel
 
 Qualsiasi info in UML può essere soppressa:
 - L'assenza di qualcosa non dimostra nulla
+
+
+%% Begin Waypoint %%
+- **[[UML]]**
+	- [[Activity Diagram]]
+	- [[Class Diagram]]
+	- [[Communication Diagram]]
+	- [[Component Diagram]]
+	- [[concetto di profilo]]
+	- [[Deployment Diagram]]
+	- [[Diagrammi di Interazione]]
+	- [[Object Diagram]]
+	- [[Package Diagram]]
+	- [[Sequence Diagram]]
+	- [[State Machine Diagram]]
+
+%% End Waypoint %%

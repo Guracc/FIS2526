@@ -34,3 +34,11 @@
     - Rimediare ad errori (bug fixing).
     - Migliorare il sistema o adattarlo.
     - Aggiungere o modificare funzionalità.
+
+
+%% Begin Waypoint %%
+- **[[Sviluppo Software]]**
+	- [[Fasi del development]]
+	- [[Fasi del Management]]
+
+%% End Waypoint %%

@@ -21,3 +21,38 @@ La maggior parte del lavoro di design é routine: I problemi vengono risolti **r
 - **Design Pattern**: buona soluzione a problema ricorrente
 - **Stili architetturali**: architettura generica che suggerisce come decomporre il sistema
 - **Software Frameworks**: insieme di classi ed interfacce cooperanti che implementano un **design** per uno specifico dominio o tipologia di app
+
+
+
+%% Begin Waypoint %%
+- **[[Design Architetturale]]**
+	- **[[Design Patterns]]**
+		- [[Abstract Factory]]
+		- [[Adapter Method]]
+		- [[Facade Method]]
+		- [[Factory Method]]
+		- [[GRASP]]
+		- [[MVC]]
+		- [[Observer Method]]
+		- [[State Pattern]]
+		- [[Template Method]]
+	- **[[Stili Architetturali]]**
+		- **[[Stili di Controllo]]**
+			- [[Broadcast model]]
+			- [[Call-return model]]
+			- [[Manager model]]
+		- [[Architetture Eterogenee]]
+		- [[Client-Server]]
+		- [[Layered]]
+		- [[Microservice]]
+		- [[P2P]]
+		- [[Pipe and Filter]]
+		- [[Repository]]
+		- [[Three-Tier Client-Server]]
+		- [[Two tier]]
+		- [[Two-Tier Client-Server]]
+	- [[Architectural Design]]
+	- [[Component Design]]
+	- [[Frameworks]]
+
+%% End Waypoint %%
