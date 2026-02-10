@@ -9,4 +9,5 @@
 ![[Pasted image 20260210202545.png]]
 
 ### Riassunto:
-A differnza della [[Abstract Factory]] qua definiamo anche le **conc**
+A differnza della [[Abstract Factory]] qua definiamo anche le **concrete factories**. l'obiettivo principale non è tanto uniformare quanto fare *information hiding*.
+É legittimo definire anche solo una singola *Concrete Factory* class
