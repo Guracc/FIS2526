@@ -35,6 +35,19 @@
 	- [[Fasi del development]]
 	- [[Fasi del Management]]
 - **[[UML]]**
+	- **attachments**
+
+	- [[Activity Diagram]]
+	- [[Class Diagram]]
+	- [[Communication Diagram]]
+	- [[Component Diagram]]
+	- [[concetto di profilo]]
+	- [[Deployment Diagram]]
+	- [[Diagrammi di Interazione]]
+	- [[Object Diagram]]
+	- [[Package Diagram]]
+	- [[Sequence Diagram]]
+	- [[State Machine Diagram]]
 - [[DevOps]]
 
 %% End Waypoint %%

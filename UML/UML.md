@@ -1,13 +1,5 @@
 ![[Pasted image 20260210103927.png]]
-
-**I più utilizzati sono:**
-- [[Class Diagram]]
-- [[Activity Diagram]]
-- [[Sequence Diagram]]
-- [[Use Case Diagrams]]
-- [[State Machine Diagram]]
-
-%% Begin Waypoint %%
+%% Begin Landmark %%
 - **attachments**
 
 - [[Activity Diagram]]
@@ -22,7 +14,15 @@
 - [[Sequence Diagram]]
 - [[State Machine Diagram]]
 
-%% End Waypoint %%
+%% End Landmark %%
+
+**I più utilizzati sono:**
+- [[Class Diagram]]
+- [[Activity Diagram]]
+- [[Sequence Diagram]]
+- [[Use Case Diagrams]]
+- [[State Machine Diagram]]
+
 UML o *Unified Modeling Language* é una famiglia di notazioni grafiche utili a supportare la descrizione e la progettazione dei sistemi software
 
 Standard OMG (Object Management Group), un consorzio di aziende IT non profit che crea standard nel contesto IT
