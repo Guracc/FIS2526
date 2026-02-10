@@ -29,7 +29,7 @@ Qual'è il primo oggetto oltre lo strato UI che riceve e coordina un'*operazione
 - **Pattern Comportamentali** (come classi interagiscono tra di loro):
 	- [[Template Method]]
 	- [[Observer Method]]
-	- [[State Method]]
+	- [[State Pattern]]
 
 ### Descrizione di un Design Pattern:
 - **Nome** (una due parole)

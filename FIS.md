@@ -14,6 +14,7 @@
 		- [[GRASP]]
 		- [[MVC]]
 		- [[Observer Method]]
+		- [[State Pattern]]
 		- [[Template Method]]
 	- **[[Stili Architetturali]]**
 		- **[[Stili di Controllo]]**

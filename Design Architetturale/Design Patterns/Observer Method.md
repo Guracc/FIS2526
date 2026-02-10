@@ -13,5 +13,16 @@ Definisce una dipendenza "lasca" uno a molti, in modo che quando un oggetto camb
 
 **L'oggetto osservato deve fornire un'interfaccia standard per la registrazione**
 - attach(Osservatore) e detach(Osservatore)
+- Ovvero, per attaccarsi bisogna passargli un oggetto di tipo osservatore (ci sta), così sa su chi fare notify
 L'oggetto osservato deve poter notificare:
 - L'oggetto osservato ha **notify()** che chiama tutti gli **update()** dei registrati (già definito).
+#### Class Diagram
+![[Pasted image 20260210222444.png]]
+
+### Conseguenze:
+- Collegamento lasco tra Osservato e Osservatori
+- L'Osservato sa che vi è una lista di Osservatori ma non li conosce (la lista è dinamica)
+- Osservato e Osservatori possono appartenere a diversi strati di astrazione
+- Supporto per la **comunicazione broadcast**
+- Modifiche inaspettate:
+	- Una modifica 'innocente' nell'osservato può scatenare una cascata di modifiche negli osservatori

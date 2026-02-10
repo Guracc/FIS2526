@@ -29,6 +29,7 @@ Nota: [[Frameworks]]
 - [[GRASP]]
 - [[MVC]]
 - [[Observer Method]]
+- [[State Pattern]]
 - [[Template Method]]
 
 %% End Landmark %%
