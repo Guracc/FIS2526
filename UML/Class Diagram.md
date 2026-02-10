@@ -115,4 +115,47 @@ Corrispondono a *metodi e campi static* in Java:
 > - C'é una logica dietro e non é solo una creazione
 > - Quando c'é polimorfismo (decido che sottoclasse dargli)
 
+## Differenza tra Operazioni e Metodi
+Le operazioni sono la dichiarazione della procedura (il nome tipo numberOfElements)
+Mentre il *metodo* è il *corpo* di tale procedura/funzione
+- Specifica il behaviour
 
+Nel *diagramma delle classi* possiamo scriverlo come nota a fianco di tale operazione
+
+### Classi Abstract:
+
+Le classi abstract sono molto molto più generiche dei \<<datatype\>> o <\<enumerate>>, infatti possiamo descriverci dentro sia attributi che operazioni astratte.
+> [!attention]
+> Giustamente i figli faranno l'override implicito e realizzeranno quelle operazioni con il rispettivo metodo
+
+## Dipendenze
+Fanno notare come cambiare una classe modifica anche un'altra (di norma se aggiungiamo una classe all'interno di un'altra).
+
+![[Pasted image 20260209214914.png]]
+
+Bisogna mostrare le **dipendenze più importanti**.
+Durante lo sviluppo bisogna minimizzare le dipendenze ed *evitare quelle cicliche*.
+Tool per costruire il diagramma delle dipendenze: *Stan4J*
+
+## Note aggiuntive
+### Omissioni:
+![[Pasted image 20260209215301.png]]
+
+L'omissione di un comportamento non permette di effettuare deduzioni, solo se non mettiamo le sezioni!!
+
+### Interfacce
+- è *l'insieme delle operazioni visibili all'esterno* degli oggetti che sono istanze di quella classe
+- è *un'entità "simile" ad una classe* (astratta)
+	- Ha solo operazioni pubbliche
+
+La notazione **é al contrario**, Le classi che utilizzano un'interfaccia la *implementano* o le *fornisce un'interfaccia*. (pensiamola ad un host di un demone, gli fornisce un corpo)
+
+#### Notazione Lollipop e Socket
+- Il lollipop rappresenta l'interfaccia esposta/**fornita** da una classe
+- Il semicerchio socket rappresenta l'interfaccia **richiesta**
+	- Quindi é una dipendenza
+Le interfacce **riducono l'accoppiamento**
+
+![[Pasted image 20260209220816.png]]
+
+![[Pasted image 20260209220822.png]]

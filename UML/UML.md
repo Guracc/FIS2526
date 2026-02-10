@@ -1,10 +1,15 @@
+![[Pasted image 20260210103927.png]]
+
 %% Begin Waypoint %%
+- **attachments**
+
 - [[Class Diagram]]
 - [[concetto di profilo]]
+- [[Diagrammi di Interazione]]
 - [[Object Diagram]]
+- [[Sequence Diagram]]
 
 %% End Waypoint %%
-
 UML o *Unified Modeling Language* é una famiglia di notazioni grafiche utili a supportare la descrizione e la progettazione dei sistemi software
 
 Standard OMG (Object Management Group), un consorzio di aziende IT non profit che crea standard nel contesto IT
@@ -71,7 +76,7 @@ Citato da **Philippe Kruchten**
 | Vista            | Ruolo           | Obiettivo (Sintesi)                     | Diagrammi Tipici                                                                             |
 | :--------------- | :-------------- | :-------------------------------------- | :------------------------------------------------------------------------------------------- |
 | **Logica**       | Architetti      | Struttura funzionale e astrazione dati. | [[Class Diagram]], Object Diagram                                                            |
-| **Processo**     | Integratori     | Flussi dinamici, runtime e prestazioni. | [[Sequence Diagram]], [[Activity Diagram]], [[State Machine Diagram]], Communication Diagram |
+| **Processo**     | Integratori     | Flussi dinamici, runtime e prestazioni. | [[Diagrammi di Interazione]], [[Activity Diagram]], [[State Machine Diagram]], Communication Diagram |
 | **Sviluppo**     | Programmatori   | Organizzazione moduli e file sorgente.  | [[Component Diagram]], Package.                                                              |
 | **Fisica**       | Sistemisti      | Distribuzione su hardware e reti.       | [[Deployment Diagram]]                                                                       |
 | **Scenari (+1)** | Analisti/Utenti | Requisiti e comportamento esterno.      | [[Use Case Diagram]]                                                                         |
