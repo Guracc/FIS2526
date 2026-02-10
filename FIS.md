@@ -2,6 +2,10 @@
 - **assets**
 
 - **[[Design Architetturale]]**
+	- **attachments**
+
+	- **[[Design Patterns]]**
+		- [[GRASP]]
 	- **[[Stili Architetturali]]**
 		- **[[Stili di Controllo]]**
 			- [[Broadcast model]]
@@ -19,6 +23,7 @@
 		- [[Two-Tier Client-Server]]
 	- [[Architectural Design]]
 	- [[Component Design]]
+	- [[Frameworks]]
 - **[[Introduzione]]**
 - **[[Modelli di Processo]]**
 - **[[Requirements]]**
