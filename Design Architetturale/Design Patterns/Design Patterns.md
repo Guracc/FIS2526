@@ -20,6 +20,7 @@ Alternative sono:
 Nota: [[Frameworks]]
 
 %% Begin Landmark %%
+- [[Factory Method]]
 - [[GRASP]]
 
 %% End Landmark %%

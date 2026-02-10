@@ -5,6 +5,7 @@
 	- **attachments**
 
 	- **[[Design Patterns]]**
+		- [[Factory Method]]
 		- [[GRASP]]
 	- **[[Stili Architetturali]]**
 		- **[[Stili di Controllo]]**
