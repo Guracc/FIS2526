@@ -37,7 +37,6 @@
 - **[[Introduzione]]**
 - **[[Modelli di Processo]]**
 - **[[Refactoring]]**
-	- [[Code Smells]]
 - **[[Requirements]]**
 	- **[[Use Cases]]**
 		- [[Use Case Diagrams]]

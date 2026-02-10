@@ -39,3 +39,14 @@ Gli IDE di norma hanno refactoring semplici, esistono anche tool e plug-in che *
 - JDeodorant
 - ReSharper
 - Github Copilot
+
+%% Begin Waypoint %%
+- **attachments**
+
+- [[Code Smells]]
+- [[Extract Method]]
+- [[Move Method]]
+- [[Replace parameter with Method]]
+- [[Replace Temp with Query]]
+
+%% End Waypoint %%

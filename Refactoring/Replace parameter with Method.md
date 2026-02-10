@@ -1,0 +1,1 @@
+Metodi che hanno *molti parametri* sono difficili da capire, e la lista dei parametri dovrebbe essere ridotta il più
