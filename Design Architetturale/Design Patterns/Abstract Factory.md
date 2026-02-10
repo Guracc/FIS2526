@@ -2,11 +2,11 @@
 - Fornisce una soluzione per *creare famiglie di prodotti*, in modo che non ci sia necessità da parte dei **client** di specificare le classi concrete all'interno del codice
 - Evita che diverse piattaforme mischino le classi
 ### Soluzione:
-- Alziamo di un livello l'astrazione per il client, aka gli forniamo l'abstract class per creare degli oggetti che seguano delle regole precise
+- é un'evoluzione del Factory Method, quando noi abbiamo **tanti** factory method Definiamo un'abstract Factory per gli altri factory method da fargli usare
 ### Conseguenze:
 - Isola le classi concrete:
 	- La GUI non deve sapere niente dei prodotti che userà, neanche al moment dell'istanziazione dei prodotti
-- Rende il cabio della famiglia dei prodotti facile:
+- Rende il cambio della famiglia dei prodotti facile:
 	- Basta cambiare la classe ConcreteFactory
 - Favorisce la consistenza dei prodotti di una famiglia
 - Non è facile aggiungere nuovi prodotti:

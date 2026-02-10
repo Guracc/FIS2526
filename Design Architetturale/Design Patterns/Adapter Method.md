@@ -1,0 +1,2 @@
+é un **pattern strutturale**, converte l'interfaccia di una classe in un'altra interfaccia che il cliente si aspetta
+Permette a delle classi di lavorare assieme anche se non potrebbero visto che hanno interfacce incompatibili

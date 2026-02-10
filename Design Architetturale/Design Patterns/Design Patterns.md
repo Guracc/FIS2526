@@ -23,6 +23,7 @@ Nota: [[Frameworks]]
 - **attachments**
 
 - [[Abstract Factory]]
+- [[Adapter Method]]
 - [[Factory Method]]
 - [[GRASP]]
 

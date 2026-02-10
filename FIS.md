@@ -8,6 +8,7 @@
 		- **attachments**
 
 		- [[Abstract Factory]]
+		- [[Adapter Method]]
 		- [[Factory Method]]
 		- [[GRASP]]
 	- **[[Stili Architetturali]]**
