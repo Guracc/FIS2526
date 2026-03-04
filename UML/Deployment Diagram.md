@@ -1,6 +1,6 @@
 Vista **molto implementativa**, mostra la *relazione tra hardware e software* in un sistema SW.
 Esiste un forte link tra Componente e Deploy Diagram.
-![[Pasted image 20260210161941.png]]
+![[attachments/Pasted image 20260210161941.png]]
 
 ### Nodi e Connessioni
 Un **nodo** rappresenta un tipo di *risorsa computazionale*:
@@ -22,7 +22,7 @@ Nel caso in cui vogliamo "portare in vita" un file sorgente per esempio dobbiamo
 Attenzione ulteriore, é meglio modellare come componenti le parti che stiamo implementando noi
 
 ## Esempio
-![[Pasted image 20260210163529.png]]
+![[attachments/Pasted image 20260210163529.png]]
 
 ### Tagged Values
 Sono caratteristiche, quindi di norma scriviamo:
@@ -34,11 +34,11 @@ Sono caratteristiche, quindi di norma scriviamo:
 
 ## Relazione tra Deployment Diagram e [[Component Diagram]]:
 Data questa architettura Hardware:
-![[Pasted image 20260210164009.png]]
+![[attachments/Pasted image 20260210164009.png]]
 E questa Architettura Software:
-![[Pasted image 20260210164027.png]]
+![[attachments/Pasted image 20260210164027.png]]
 
 Possiamo anche incapsulare alcuni (o tutti) i component all'interno dei nostri nodi
 
 Ed ecco il diagramma misto (Bismillah):
-![[Pasted image 20260210164302.png]]
+![[attachments/Pasted image 20260210164302.png]]

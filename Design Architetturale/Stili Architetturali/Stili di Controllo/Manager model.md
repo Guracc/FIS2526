@@ -3,4 +3,4 @@ Una componente prende il ruolo di *manager*, controlla l'avvio, la terminazione 
 
 <mark style="background: #FFF3A3A6;">Applicabile a sistemi concorrenti</mark>
 
-![[Pasted image 20260209110242.png]]
+![[attachments/Pasted image 20260209110242.png]]

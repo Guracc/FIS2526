@@ -3,7 +3,7 @@ Le *pipe* sono **connettori** che trasmettono i dati tra filtro e filtro
 
 A livello micro, pipe and filter sono i programmi nella **shell UNIX**.
 
-![[Pasted image 20260208161047.png]]
+![[attachments/Pasted image 20260208161047.png]]
 
 ### Pro e Contro
 

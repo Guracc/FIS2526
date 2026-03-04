@@ -7,14 +7,14 @@ Le state machine sono sempre **associate ad una classe** (o insieme di tali).
 Rappresenta una situazione nella vita di un'entità durante la quale delle **condizioni vengono soddisfatte** e delle *attività possono essere eseguite*
 - In programmazione lo stato di un'oggetto (o ancora meglio classe) é un set di valori precisi che associamo ai suoi attributi
 - Gli stati di una macchina a stati UML sono più astratti: ad ognuno di essi corrisponde un diverso comportamento del sistema
-	![[Pasted image 20260210143614.png]]
+	![[attachments/Pasted image 20260210143614.png]]
 ### Rappresentazione grafica
 
 Le state machine UML sono dei **grafi** composti da nodi e archi.
 Concettualmente aggiungono dei costrutti sintattici e un po' di semantica:
 - **nodo**: stato
 - **archi**: transizione (evento + guardia (condizione booleana) + attività)
-![[Pasted image 20260210143726.png]]
+![[attachments/Pasted image 20260210143726.png]]
 #### Semantica
 Una macchina a stati è sempre associata ad una **entità**, classe o sistema SW e ne descrive il suo comportamento
 La macchina a stati riceve eventi che vengono salvati su una coda ed estratti una alla volta (**Buffer**), come la macchina a stati di Touring.

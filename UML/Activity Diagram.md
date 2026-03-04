@@ -1,4 +1,4 @@
-![[Pasted image 20260210151351.png]]
+![[attachments/Pasted image 20260210151351.png]]
 
 é praticamente come i **FlowChart**, descrivono **come viene svolta** un'attività relativa ad una qualsiasi entità.
 "come viene svolta" = qual'é il *flusso di azioni* che devono accadere (o che non accadono).
@@ -15,9 +15,9 @@ Anche **più di una entità contemporaneamente**:
 #### Nodi Azione:
 - Possono espresse in modo informale, col codice o invocare un'operazione di una classe
 - Possiamo anche invocare un'altra attività: 
-	- ![[Pasted image 20260210153439.png]]
+	- ![[attachments/Pasted image 20260210153439.png]]
 	- Anche chiamato **rake**:
-		![[Pasted image 20260210153553.png]]
+		![[attachments/Pasted image 20260210153553.png]]
 > [!danger]
 > Un nodo azione viene eseguito solo quando sono presenti i token su tutti gli archi in entrata (ovvero abbiamo tutti i risultati dei flussi in entrata)
 #### Nodi iniziali e finali

@@ -9,16 +9,16 @@ Un package può contenere sia elementi (classi tipo) che sotto-package, (si crea
 > Però in UML è più generale
 
 ### Metodi di rappresentare i Package
-![[Pasted image 20260210170041.png]]
+![[attachments/Pasted image 20260210170041.png]]
 
 ### Visibilità
-![[Pasted image 20260210170101.png]]
+![[attachments/Pasted image 20260210170101.png]]
 
 ### Dipendenze:
 I package diagram descrivono i package e le dipendenze, frecce direzionate senza <\<stereotypes>>
 
 Esempio:
-	![[Pasted image 20260210170351.png]]
+	![[attachments/Pasted image 20260210170351.png]]
 - In questo caso <mark style="background: #FFF3A3A6;">Bank dipende da Accounting</mark>. Ovvero Esiste *almeno una classe che dipende da una classe* che é in **Accounting**
 	- La classe in accounting deve essere public!!
 
@@ -34,6 +34,6 @@ Esempio:
 
 > In un sistema medio-grande, un diagramma dei package è una delle cose più utili per tenere sotto controllo la complessità strutturale del codice #quote
 
-![[Pasted image 20260210170915.png]]
+![[attachments/Pasted image 20260210170915.png]]
 
 Esistono anche diagram misti, come il Use Case Package Diagram

@@ -28,7 +28,7 @@ Le app a microservizi sono infinitamente più scalabili, se l'app cresce in un *
 - Nel system diagram scriviamo:
 	- rpc = remote procedure call (all'interno delle funzioni)
 - Framework:
-- ![[Pasted image 20260208162113.png]]
+- ![[attachments/Pasted image 20260208162113.png]]
 #### GateWay e REST:
 L'API Gateway espone un'interfaccia verso i client
 

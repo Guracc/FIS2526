@@ -1,6 +1,6 @@
 Gli object diagram servono a chiarire i Class diagram "complessi"
 
-![[Pasted image 20260209194039.png]]
+![[attachments/Pasted image 20260209194039.png]]
 
 Come già detto andiamo ad istanziare le relazioni e i valori, gli oggetti si scrivono come nome: classe e volendo con i nomi degli attributi. (attributi -> Nome: P2)
 

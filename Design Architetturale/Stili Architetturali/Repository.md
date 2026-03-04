@@ -6,7 +6,7 @@ Adatto per applicazione in cui i dati sono prodotti da un sottosistema e utilizz
 I CASE sono tool che supportano lo sviluppo e la manutenzione del software
 Per esempio possiamo avere un database integrato per memorizzare tutti gli artefatti del processo software (tipo GitHub)
 
-![[Pasted image 20260208145958.png]]
+![[attachments/Pasted image 20260208145958.png]]
 
 Un esempio di CASE Tool che abbiamo visto é [[Visual Paradigm]]
 

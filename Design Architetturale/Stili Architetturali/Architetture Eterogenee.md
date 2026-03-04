@@ -4,6 +4,6 @@ Esistono **due** modi per combinare gli stili architetturali ottenendo un'*archi
 
 ### Esempio compilatore:
 
-![[Pasted image 20260208161243.png]]
+![[attachments/Pasted image 20260208161243.png]]
 
 Mix di architetture <mark style="background: #FF5582A6;">pipe and filters</mark> e <mark style="background: #FFF3A3A6;">repository</mark>

@@ -33,7 +33,7 @@ Oggetti connessi tra di loro possono collaborare per compiere task + complessi:
 ### Componenti delle Classi:
 Una classe in UML è rappresentata da un rettangolo con il **nome** della classe all'interno
 Possiamo aggiungere gli *attributi* e le *operazioni*
-![[Pasted image 20260209181005.png]]
+![[attachments/Pasted image 20260209181005.png]]
 
 #### Attributi:
 Visibilità nome: tipo \[molteplicità] = default {proprietà}
@@ -77,7 +77,7 @@ visibilità nome (lista parametri) : tipo-ritornato {proprietà}
 I datatype non hanno valori, sono praticamente delle abstract class
 Si rappresentano come classi con lo stereotipo <\<datatype>>
 
-![[Pasted image 20260209191934.png]]
+![[attachments/Pasted image 20260209191934.png]]
 
 ### Associazioni:
 Un'associazione rappresenta una **relazione** fisica o concettuale **tra classi**:
@@ -93,7 +93,7 @@ Esistono anche **associazioni riflessive**
 
 Le associazioni quindi fan vedere **di chi possiamo vedere i dati o chiamare le classi**
 Inoltre meglio dividere sostanzialmente le classi
-![[Pasted image 20260209192911.png]]
+![[attachments/Pasted image 20260209192911.png]]
 
 #### Per tradurre in Java
 Associazione molteplicità 1 -> attributo
@@ -108,7 +108,7 @@ Corrispondono a *metodi e campi static* in Java:
 - **Operazioni**: le operazioni non operano solo su una particolare istanza della classe, ma *sulla classe stessa*
 	- Non dipende dagli oggetti, infatti se faccio create non opero su un oggetto, anche se non ne ho ne creo uno
 
-![[Pasted image 20260209194851.png]]
+![[attachments/Pasted image 20260209194851.png]]
 
 > [!example]
 > I factory é bene specificarli quando:
@@ -131,7 +131,7 @@ Le classi abstract sono molto molto più generiche dei \<<datatype\>> o <\<enume
 ## Dipendenze
 Fanno notare come cambiare una classe modifica anche un'altra (di norma se aggiungiamo una classe all'interno di un'altra).
 
-![[Pasted image 20260209214914.png]]
+![[attachments/Pasted image 20260209214914.png]]
 
 Bisogna mostrare le **dipendenze più importanti**.
 Durante lo sviluppo bisogna minimizzare le dipendenze ed *evitare quelle cicliche*.
@@ -139,7 +139,7 @@ Tool per costruire il diagramma delle dipendenze: *Stan4J*
 
 ## Note aggiuntive
 ### Omissioni:
-![[Pasted image 20260209215301.png]]
+![[attachments/Pasted image 20260209215301.png]]
 
 L'omissione di un comportamento non permette di effettuare deduzioni, solo se non mettiamo le sezioni!!
 
@@ -156,6 +156,6 @@ La notazione **é al contrario**, Le classi che utilizzano un'interfaccia la *im
 	- Quindi é una dipendenza
 Le interfacce **riducono l'accoppiamento**
 
-![[Pasted image 20260209220816.png]]
+![[attachments/Pasted image 20260209220816.png]]
 
-![[Pasted image 20260209220822.png]]
+![[attachments/Pasted image 20260209220822.png]]

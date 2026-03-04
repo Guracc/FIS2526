@@ -1,4 +1,4 @@
-![[Pasted image 20260210103927.png]]
+![[attachments/Pasted image 20260210103927.png]]
 %% Begin Landmark %%
 - **attachments**
 
@@ -101,11 +101,11 @@ Citato da **Philippe Kruchten**
 
 ### UML nel processo
 
-![[Pasted image 20260209115028.png]]
+![[attachments/Pasted image 20260209115028.png]]
 
 Vediamo come alcuni Diagrammi UML vengono utilizzati due volte (sia come Prospettiva Software) che Prospettiva Concettuale, per esempio:
 
-![[Pasted image 20260209115123.png]]
+![[attachments/Pasted image 20260209115123.png]]
 
 ## UML non é abbastanza
 
@@ -125,7 +125,7 @@ Un profilo è costituito da:
 - **Vincoli aggiuntivi**: per *vietare* l'uso di alcuni elementi nel linguaggio
 - **Informazioni semantiche aggiuntive**: relative agli elementi aggiuntivi
 
-![[Pasted image 20260209115557.png]]
+![[attachments/Pasted image 20260209115557.png]]
 
 ## Legalità di UML
 

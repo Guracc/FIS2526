@@ -1,4 +1,4 @@
-![[Pasted image 20260208150441.png]]
+![[attachments/Pasted image 20260208150441.png]]
 
 **Tre strati software**:
 - Interfaccia utente (presentation logic)
@@ -12,6 +12,6 @@
 ### Thin Client vs. Thick client
 Dato che abbiamo tre strati su due livelli dobbiamo decidere dove mettere le cose:
 
-![[Pasted image 20260208150608.png]]
+![[attachments/Pasted image 20260208150608.png]]
 
 L'unica scelta é dove mettere l'application logic (se ne client o nel Data-Tier).

@@ -13,16 +13,16 @@ I componenti sono **entità logiche** che sono realizzate da **artefatti** (enti
 Il **Diagramma delle componenti** mostra le *componenti* che costituiscono il sistema e le *dipendenze tra di esse*.
 Sono utili per **rappresentare l'architettura software** (High Level design) di un sistema.
 
-![[Pasted image 20260210160052.png]]
+![[attachments/Pasted image 20260210160052.png]]
 
 ### Componenti vs. classi
 Perché si usano le componenti *per descrivere L'HLD* o architettura di un sistema SW?
 Le classi sono componenti di grana troppo fine.
 
 ### Notazione:
-Un **componente** è mostrato come un rettangolo con <\<component>> oppure l'icona ![[Pasted image 20260210160204.png|24]].
+Un **componente** è mostrato come un rettangolo con <\<component>> oppure l'icona ![[attachments/Pasted image 20260210160204.png|24]].
 
 Le **interfacce** sono raffigurate come lollipop e socket, uguali al [[Class Diagram#Notazione Lollipop e Socket]].
-![[Pasted image 20260210160437.png]]
+![[attachments/Pasted image 20260210160437.png]]
 
 
