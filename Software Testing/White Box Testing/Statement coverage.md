@@ -6,5 +6,5 @@ non é detto che *copriamo tutte le branch*
 - Selezionare alcuni path che coprono tutti gli statement
 - Scegliere gli input in modo da percorrere i path selezionati
 
-![[Pasted image 20260210235831.png]]
+![[attachments/Pasted image 20260210235831.png]]
 

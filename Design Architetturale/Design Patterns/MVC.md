@@ -11,7 +11,7 @@ Divide un'applicazione con GUI in tre *tipologie di componenti*:
 Praticamente é come un [[Three-Tier Client-Server]]:
 
 ### Struttura:
-![[Pasted image 20260210221552.png]]
+![[attachments/Pasted image 20260210221552.png]]
 Il model ha già tutti gli endpoint **observer** pre-impostati.
 Il model chiama observer.notify, che manda un messaggio alla view ed al controller.
 se sono subscribati! ricevono i messaggi e vedono se agire o no.

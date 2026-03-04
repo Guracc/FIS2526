@@ -7,7 +7,7 @@ Diversi modi di misurare la copertura:
 - **Modelli**
 	- Grafo di flusso di controllo (control flow graph)
 
-![[Pasted image 20260210235236.png]]
+![[attachments/Pasted image 20260210235236.png]]
 
 > [!warning] Equivalenza CFG
 > Possono esistere diverse rappresentazioni equivalenti di CFG

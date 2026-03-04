@@ -2,7 +2,7 @@
 
 In una *condizione composta* **ogni combinazione** delle condizioni atomiche deve essere coperta durante l'esecuzione dei test
 
-![[Pasted image 20260211000240.png]]
+![[attachments/Pasted image 20260211000240.png]]
 
 Per semplicità, dobbiamo vedere tutte le combinazioni di branch che possiamo prendere e percorrerle tutte.
 

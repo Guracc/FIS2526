@@ -4,7 +4,7 @@ Si fonda sulle *critiche ai metodi plan-Driven*:
 - Viene messa in crisi <mark style="background: #BBFABBA6;">Qualità del processo -> Qualità del prodotto</mark>
 	- Programmare è un arte: non un processo industriale
 
-![[Pasted image 20260211002159.png]]
+![[attachments/Pasted image 20260211002159.png]]
 
 ### I principi del manifesto Agile:
 

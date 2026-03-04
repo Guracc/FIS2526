@@ -7,7 +7,7 @@ Customizzati creando sottoclassi specifiche dell'applicazione.
 - Spring per JAVA app
 - Hibernate per *persistenza*
 
-![[Pasted image 20260210200015.png]]
+![[attachments/Pasted image 20260210200015.png]]
 
 Framwork vs. Librerie vs. Design Patterns:
 

@@ -8,4 +8,4 @@
 - Selezionare alcuni path che coprono tutte le branch
 - Scegliere **gli** input in modo tale da selezionarle (abbiamo più set di input di norma)
 
-![[Pasted image 20260211000109.png]]
+![[attachments/Pasted image 20260211000109.png]]

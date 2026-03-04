@@ -17,7 +17,7 @@ Definisce una dipendenza "lasca" uno a molti, in modo che quando un oggetto camb
 L'oggetto osservato deve poter notificare:
 - L'oggetto osservato ha **notify()** che chiama tutti gli **update()** dei registrati (già definito).
 #### Class Diagram
-![[Pasted image 20260210222444.png]]
+![[attachments/Pasted image 20260210222444.png]]
 
 ### Conseguenze:
 - Collegamento lasco tra Osservato e Osservatori

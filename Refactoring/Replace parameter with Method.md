@@ -2,5 +2,5 @@ Metodi che hanno *molti parametri* sono difficili da capire, e la lista dei para
 
 Se un metodo può ottenere un valore che gli è stato passato allora dovrebbe fare quel calcolo per ottenerlo
 
-![[Pasted image 20260210230948.png]]
+![[attachments/Pasted image 20260210230948.png]]
 

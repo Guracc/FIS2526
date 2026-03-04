@@ -12,7 +12,7 @@
 - Non è facile aggiungere nuovi prodotti:
 	- Alta astrazione
 
-![[Pasted image 20260210202855.png]]
+![[attachments/Pasted image 20260210202855.png]]
 
 Si produce un design e codice migliore
 - Separation of concerns

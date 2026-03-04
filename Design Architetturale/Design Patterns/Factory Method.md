@@ -9,7 +9,7 @@ Ora però il client ha sempre la logica di creazione (ovvero non sa cosa creare 
 Quindi. l'unica cosa che sa il client é che chiama quello e conosce i metodi da product
 
 ### Es:
-![[Pasted image 20260210202545.png]]
+![[attachments/Pasted image 20260210202545.png]]
 
 ### Riassunto:
 A differnza della [[Abstract Factory]] qua definiamo anche le **concrete factories**. l'obiettivo principale non è tanto uniformare quanto fare *information hiding*.

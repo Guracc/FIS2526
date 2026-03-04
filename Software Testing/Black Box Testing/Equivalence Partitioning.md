@@ -9,8 +9,8 @@ Il primo passo è quello di dividere l'*input domain* in due classi:
 - Input legali (expected)
 - *Input illegali* (unexpected)
 
-![[Pasted image 20260211001338.png]]
+![[attachments/Pasted image 20260211001338.png]]
 
-![[Pasted image 20260211001412.png]]
+![[attachments/Pasted image 20260211001412.png]]
 
 E dopo aver testato su questo? [[Boundary value analysis]]

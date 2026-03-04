@@ -53,7 +53,7 @@ Per trovare i buoni input ci basiamo su due categorie:
 	- Tutte le volte che si effettua una modifica c'é il rischio di side effect
 	- é per verificare che non ci siano state delle regressioni (side-effects) delle nostre modifiche al codice
 
-![[Pasted image 20260210233401.png]]
+![[attachments/Pasted image 20260210233401.png]]
 
 ### Altre Nozioni
 [[JUnit]] = Framework per Testing Automatizzato

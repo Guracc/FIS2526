@@ -5,7 +5,7 @@
 - Si estrae la *rappresentazione dello stato* in classi esterne
 	- Organizzate in una **gerarchia**
 - Si sfrutta il **polimorfismo** per variare il comportamento
-![[Pasted image 20260210222820.png]]
+![[attachments/Pasted image 20260210222820.png]]
 
 Semplicemente aumentiamo l'astrazione della nostra classe e rispetto ad un attributo **state** l'oggetto risponderà in modo diverso
 ### Conseguenze
