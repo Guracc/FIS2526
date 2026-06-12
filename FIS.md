@@ -19,6 +19,7 @@
 	- **[[Sviluppo Software]]**
 	- **[[UML]]**
 	- [[DevOps]]
+	- [[Memos]]
 
 %% End Waypoint %%
 
