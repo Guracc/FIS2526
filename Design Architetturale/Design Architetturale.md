@@ -1,5 +1,5 @@
 ### Cos'é il Software Design
-é un processo che *trasforma un problema in una soluzione*,
+é un processo che *trasforma un problema in una soluzione*
 Rispetto ai requisiti:
 	I requisiti definiscono il *problema (cosa)*
 Rispetto all'implementazione:
