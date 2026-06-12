@@ -10,7 +10,7 @@
 ## Design Phase
 - Definizione dei *componenti del sistema* e delle relazioni tra essi.
 - **High Level Design**: Architettura generale.
-- **Low Level Design**: Definizione della *struttura interna delle componenti*.
+- **Low Level Design**: Definizione della *struttura interna delle componenti*
 - Il design deve essere il più astratto possibile (indipendente da linguaggio o piattaforma).
 - **Deliverables**:
     - **Linguaggio UML**.

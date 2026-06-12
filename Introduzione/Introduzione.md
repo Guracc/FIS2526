@@ -1,4 +1,4 @@
-# Introduzione
+**Programming in the large**: periodo da 6 mesi o più, milioni di LOCs
 
 **Standish Group**: company di ricerca IT e consulting che fa report sul perché i progetti falliscono.
 
@@ -37,11 +37,11 @@
 
 ## Processo di Sviluppo
 Per produrre software di qualità occorre puntare sulla qualità del processo di sviluppo.
-- *sequenza di attività/fasi da seguire*
+- **Processo**: *sequenza di attività/fasi da seguire*
 - **Deliverable** = prodotto di un'attività (artefatto)
 
 ## Macro categorie dei modelli di processo
-- **Metodi agili**
+- [[Extreme Programming|Metodi Agili]]
 - **Plan driven**
 - **Metodi formali**
 

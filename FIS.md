@@ -22,3 +22,11 @@
 
 %% End Waypoint %%
 
+## Piano di studio
+
+- Review slides e materiale (crosscheck e memorizzazione)
+- Fare esercizi seconda parte
+	- Refactoring
+	- Testing
+	- UML
+- Controllo tool utilizzati a lezione (e caratteristiche)
