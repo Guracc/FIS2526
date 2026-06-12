@@ -3,7 +3,7 @@ Vedi anche: [[Fasi dello sviluppo Software]]
 ## Recap
 - **Processo**: insieme strutturato e organizzato di *attività*.
 - Considerare il software come qualsiasi altro prodotto, *focus sul processo di sviluppo*.
-- > Un modello di processo deve dire: **cosa faremo dopo**, **per quanto tempo**. (**Barry Bohem**)
+> - Un modello di processo deve dire: **cosa faremo dopo**, **per quanto tempo**. (**Barry Bohem**)
 - Obiettivo: **Dare ordine, controllo e ripetibilità**.
 
 ## Introduzione
