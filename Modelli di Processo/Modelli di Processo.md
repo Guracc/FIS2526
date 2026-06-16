@@ -4,6 +4,7 @@ Vedi anche: [[Fasi dello sviluppo Software]]
 - **Processo**: insieme strutturato e organizzato di *attività*.
 - Considerare il software come qualsiasi altro prodotto, *focus sul processo di sviluppo*.
 > - Un modello di processo deve dire: **cosa faremo dopo**, **per quanto tempo**. (**Barry Bohem**)
+
 - Obiettivo: **Dare ordine, controllo e ripetibilità**.
 
 ## Introduzione
@@ -13,6 +14,8 @@ Un **Modello** di sviluppo è un'astrazione/semplificazione del **processo di sv
 - **Prescrittivo**: più regole da seguire.
 - **Adattivo**: meno regole da seguire.
 - *Non esiste un consenso univoco sulla tecnologia adottata.*
+
+Compito dei **Manager Aziendali** (CEO, CTO, PM)
 
 ---
 
@@ -32,22 +35,24 @@ Un **Modello** di sviluppo è un'astrazione/semplificazione del **processo di sv
     4. Verification
     5. Maintenance
 
-#### Difetti
-- Lineare e rigido.
-- Niente feedback tra fasi.
-- No sviluppo parallelo.
-- *Unica data di consegna.*
-- Viene prodotta molta documentazione.
+| **Pregi**                                                 | **Difetti**                             |
+| --------------------------------------------------------- | --------------------------------------- |
+| Enfasi su *analisi dei requisiti* e *progetto di sistema* | Lineare e rigido                        |
+| Pospone l'implementazione dopo avere un buon piano        | Niente feedback tra fasi                |
+| Disciplina e pianificazione (sviluppo a fasi)             | No sviluppo parallelo                   |
+| Applicabile se i requisiti sono chiari e stabili          | *Unica data di consegna*                |
+|                                                           | Viene prodotta molta documentazione<br> |
 
 #### Varianti
 - **Waterfall con prototipazione**: Prima di iniziare con il deployment si crea un **prototipo usa e getta**.
 - **Waterfall con feedback e iterazioni**: Si può tornare indietro a fare design o altro.
 
-### [[V-Model]]
+### [[V-Model]] (Variante del waterfall)
 - Enfasi sulle **fasi di testing**.
 - Forte parallelismo: 
 ![image.png](../assets/image_1770461469478_0.png)
 - Ogni controllo fatto a destra porta ad un rifacimento di quanto fatto a sinistra.
+- Non solo *I casi di test* vengono progettati insieme alla progetatzione del progetto
 
 #### Difetti
 - Il cliente non sa esattamente cosa vuole all'inizio dello sviluppo.
