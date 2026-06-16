@@ -23,6 +23,7 @@
 		- [[Use Case Diagrams]]
 		- [[Use Case Template]]
 	- [[Memos]]
+	- [[Tools]]
 
 %% End Waypoint %%
 
