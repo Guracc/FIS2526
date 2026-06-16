@@ -76,12 +76,14 @@ Compito dei **Manager Aziendali** (CEO, CTO, PM)
 - Possiamo individuare funzionalità da rilasciare al cliente per ogni release.
 - Dopo la prima release si *procede in parallelo* tra sviluppo e feedback.
 
-#### Note su incrementale
+![[Pasted image 20260616150401.png]]
+#### Incrementale
 - Basato sulle *release*.
 - Richiede tanta pianificazione (quali funzionalità dare all'iterazione successiva).
 - **Criteri di priorità**:
     - Funzionalità ad *alto rischio*.
     - *Massimizzare il valore* dando prima le funzionalità più usate.
+    - [[Fasi del development#2. Requirements Analysis|Metodo Moscow]]
 
 #### Iterativo
 - Da subito sono presenti tutte le funzionalità e vengono raffinate/migliorate col tempo.
@@ -95,7 +97,7 @@ Compito dei **Manager Aziendali** (CEO, CTO, PM)
 - Modello **Risk Driven**.
 - Deve essere completato con altri modelli nella fase di Engineering:
     - Waterfall (con le modifiche o puro).
-    - V Model (per system critical!).
+    - V Model (per system **critical**!).
 
 ### Definizione di Rischio
 - *Circostanza potenzialmente avversa*.
@@ -107,11 +109,12 @@ Compito dei **Manager Aziendali** (CEO, CTO, PM)
 ### Fasi del modello a spirale
 1. **Planning**: Identifica gli obiettivi in termini di qualità da ottenere. Identifica le alternative (e i vincoli imposti dalle alternative).
 2. **Risk analysis**: Basata sulle richieste iniziali e sulle reazioni del cliente. *Termina con decisione go-no go* (si può cancellare il progetto).
-3. **Engineering**: Sviluppo del prodotto del livello successivo.
+3. **Go, no-go decision**
+4. **Engineering**: (*scelta del modello di sviluppo*)
     - Initial Prototype
     - Next Level Prototype
     - Engineered System
-4. **Customer Evaluation**: Feedback dal customer.
+5. **Customer Evaluation**: Feedback dal customer.
 
 ---
 
