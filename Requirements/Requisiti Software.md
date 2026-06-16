@@ -39,13 +39,26 @@ Scopo principale: *creare e mantenere aggiornato* un **documento dei requisiti**
 ### [[Fasi del development]]
 - **Elicitation**: Estrazione dei requisiti.
 - **Analysis**: Analisi di fattibilità e conflitti.
+	- Ma anche: missing requirements
+	- Viene definita la priorità:
+		- Scala numerica
+		- Scala MoSCoW
 - **Specification**: Documentazione formale.
+	- Divisione in requisiti utente e requisiti di sistema
 - **Validation**: Verifica con il cliente.
+	- Oppure *formal peer reviewes* ovvero confronto con professionisti non coinvolti nella stesura dei documenti
+	- Oppure, scrivere dei casi di test a partire dai requisiti
+	- Sviluppare un prototipo
+
+
+> [!NOTE] Definizione
+> Non è detto che in un documento dei requisiti siano presenti entrambi, se sono presenti entrambi però devono essere allineati
 
 ### [[Fasi del Management]]
 - Mantenere un agreement con il cliente.
 - Controllare i requirements baseline.
 - Gestire i cambiamenti (change management).
+	- *Impact analysis* per i cambi richiesti
 - Mantenere i requisiti consistenti con i piani.
 
 ---

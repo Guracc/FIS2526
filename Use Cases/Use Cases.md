@@ -1,5 +1,3 @@
-# Use Cases
-
 Ideato da *Ivar Jacobson*.
 
 ## Cos'è un Use Case?

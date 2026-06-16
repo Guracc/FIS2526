@@ -57,7 +57,7 @@ Possiamo aggiungerlo anche subito dopo nei passaggi del template
 After step x: nomeEstensione
 Nel caso in cui stiamo compilando il template di un'estensione aggiungiamo nel titolo che é una estensione
 ## Generalizzazione
-![image.png](../../assets/image_1770485377578_0.png)
+![image.png](image_1770485377578_0.png)
 Negli use case generalizzati citiamo i passaggi dello use case principale, se notiamo una deviazione scriviamo (tra parentesi)
 oX (X numero del passaggio)
 Se vogliamo copiarlo scriviamo X, numero del passaggio

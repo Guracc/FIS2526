@@ -4,7 +4,7 @@ Composizione:
 **Relazioni**: tra gli attori e gli use case (indica partecipazione!)
 **Confini del sistema**: un rettangolo disegnato intorno agli use case per indicare i confini del sistema
 ## Tutti gli use case devono essere dal punto di vista dell'utente
-![image.png](../../assets/image_1770482505195_0.png)
+![image.png](image_1770482505195_0.png)
 - Limiti del sistema
 Quando si vuole costruire un sistema la prima cosa da fare é **stabilire** i suoi **limiti**
 Cosa fa parte del sistema *da sviluppare* o no
@@ -20,7 +20,7 @@ Chi guadagna qualcosa dal sistema
 Quelli su cui il sistema ha delle mire
 Chi produce qualcosa (o offre un servizio) per il sistema
 - Gerarchie di Attori
-![image.png](../../assets/image_1770484304322_0.png)
+![image.png](image_1770484304322_0.png)
 Cliente e Agente sono delle versioni specifiche di Acquirente
 Ereditano tutte le operazioni degli altri due
 - Relazioni tra use case
@@ -28,13 +28,13 @@ Ereditano tutte le operazioni degli altri due
 Decomporre uno use case complicato (la freccia va dal generico allo specifico)
 Simile alle funzioni, si fattorizza un comportamento comune in use cases e lo si richiama
 *Lo use case principale senza use case incluso risulta incompleto*
-![image.png](../../assets/image_1770484628499_0.png)
+![image.png](image_1770484628499_0.png)
 Negli use case template si dichiara così: [[Use Case Diagram#^referenced-block-mrg]]
 **Estensione** <<extend>>
 Mostra un comportamento opzionale di uno use case (va dall'alternativa al principale)
 Definisce un **punto di estensione**, ma non conosce il comportamento dell'estensione. *é una delle esecuzioni alternative significative*
 Lo use case di estensione é solitamente incompleto
-![image.png](../../assets/image_1770485173184_0.png) {:height 352, :width 505}
+![image.png](image_1770485173184_0.png) {:height 352, :width 505}
 Nei template [[Use Case Diagram#^referenced-block-mrg]]
 **Generalizzazione** <<extend>> con freccia solida
 Come negli attori, possiamo avere use case più specifici (pay by card, pay by cash) che specializzano uno più generico
@@ -54,6 +54,6 @@ Numero o pin errati
 La cifra potrebbe non essere disponibile
 L'utente potrebbe non confermare o *voler richiedere la ricevuta*
 Si hanno **scenari diversi** ma l'utente ha lo scopo di **prelevare del contante** che é lo use case
-![image.png](../../assets/image_1770482915839_0.png)
+![image.png](image_1770482915839_0.png)
 - Descrivere uno Use Case
 ![$[Use Case Template]]
