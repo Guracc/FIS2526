@@ -1,5 +1,3 @@
-# DevOps
-
 > DevOps è un approccio iterativo basato su Continuous Integration che promuove la collaborazione tra sviluppo (Dev) ed operation (Ops).
 
 Basato sul controbilanciare la fase di *Development* e l'implementazione sul *System*.

@@ -1,10 +1,8 @@
-# Requisiti Software
-
 > Un requisito software descrive *qualcosa* che il sistema dovrà fare, o un *vincolo* a cui deve sottostare.
 
 > "La parte più complessa nella realizzazione di un sistema software consiste nel **decidere cosa realizzare**" - Fred Brooks
 
-> "Aggiungere personale ad un progetto SW in ritardo significa solo aumentare il ritardo."
+> "Aggiungere personale ad un progetto SW in ritardo significa solo aumentare il ritardo." - Fred Brooks
 
 ## Importanza dei Requisiti
 Secondo un report IBM, rimuovere un difetto originato nei requisiti durante la fase di testing è **15 volte più costoso** che correggerlo subito. I difetti dovrebbero essere scoperti il più presto possibile.
@@ -36,7 +34,7 @@ Secondo un report IBM, rimuovere un difetto originato nei requisiti durante la f
 ---
 
 ## Requirements Engineering
-Scopo principale: *creare e mantenere aggiornato* un **documento dei requisiti**. È un processo iterativo che comprende sviluppo e gestione.
+Scopo principale: *creare e mantenere aggiornato* un **documento dei requisiti**. È un processo *iterativo* che comprende sviluppo e gestione.
 
 ### [[Fasi del development]]
 - **Elicitation**: Estrazione dei requisiti.

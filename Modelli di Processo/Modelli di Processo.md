@@ -120,7 +120,7 @@ Compito dei **Manager Aziendali** (CEO, CTO, PM)
 
 ## [[Unified Process - UP]]
 - Unificato i metodi di sviluppo da *Booch, Rumaugh e Jacobson*.
-- Sviluppo di sistemi ad oggetti con *Notazione UML per tutto il processo*.
+- Sviluppo di sistemi ad oggetti con *Notazione UML per tutto il processo*
 - Supportato da Tool Visuali in ogni fase.
 - Guidato da *Use Case*.
 - Incorpora i lati positivi del Modello a Spirale.
@@ -144,6 +144,7 @@ Compito dei **Manager Aziendali** (CEO, CTO, PM)
 - Compriamo il software su un *marketplace*.
 ![image.png](../assets/image_1770472651107_0.png)
 - **Tradeoff**: dobbiamo *modificare i requisiti del cliente* in base ai prodotti software disponibili.
+- **WebRatio**: marketplace
 
 ---
 
@@ -157,11 +158,12 @@ Compito dei **Manager Aziendali** (CEO, CTO, PM)
 | Sistemi grandi o safety-critical | Sistemi e team piccoli, tempi rapidi |
 
 ---
-Vedi anche: [[Dev-Ops]]
+Vedi anche: [[DevOps]]
 
 
 %% Begin Waypoint %%
 - **[[Modelli di Processo]]**
+	- [[DevOps]]
 	- [[Extreme Programming]]
 
 %% End Waypoint %%
